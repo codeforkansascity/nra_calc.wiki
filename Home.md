@@ -1,1 +1,3 @@
-Welcome to the nra_calc wiki!
+Welcome to the NRACalculator wiki.
+
+This will be the knowledge base of the project.
